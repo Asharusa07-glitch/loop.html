@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Multiplication Table</h1>
+    <input placeholder="Table Number" id="tab_num"></input>
+    <input placeholder="Number of Times" id="num_time"></input>
+    <button id="start_btn">Start</button>
+    <div id="table_div"></div>
+</body>
+<script>
+    let tabNum = document.getElementById("tab_num")
+    let numTime = document.getElementById("num_time")
+    let startBtn = document.getElementById("start_btn")
+    let tableDiv = document.getElementById("table_div")
+    let renderTable = () => {
+        let tabNumValue = tabNum.value
+        let numTimeValue = numTime.value
+        tableDiv.innerHTML = ""
+        for (x = 1; x <= numTimeValue; x++) {
+            let para = "<p>" + tabNumValue + " x " + x + " = " + x * tabNumValue + "</p>"
+            tableDiv.innerHTML += para 
+        }
+
+    }
+    startBtn.addEventListener("click", renderTable)
+</script>
+</html>

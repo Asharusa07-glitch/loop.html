@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Countdown</h1>
+    <input placeholder="Enter the number" id="user_input"></input>
+    <button id="start_button">Start</button>
+    <div id="counting_div"></div>
+</body>
+<script>
+    let userInput = document.getElementById("user_input")
+    let startBtn = document.getElementById("start_button")
+    let countingDiv = document.getElementById("counting_div")
+    let renderCountdown = () => {
+        let userInputValue = userInput.value 
+        countingDiv.innerHTML = ""
+        for (x = userInputValue; x >= 1; x--) {
+            let para = "<p>" + x + "</p>"
+            countingDiv.innerHTML += para
+        } 
+    }
+    startBtn.addEventListener("click", renderCountdown)
+</script>
+</html>

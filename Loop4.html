@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Sum of Numbers</h1>
+    <input placeholder="Enter Your Number" id="user_input"></input>
+    <button id="start_button">Start</button>
+    <div id="sum_div"></div>
+</body>
+<script>
+    let userInput = document.getElementById("user_input")
+    let startBtn = document.getElementById("start_button")
+    let sumDiv = document.getElementById("sum_div")
+    let renderSum = () => {
+        let userInputValue = userInput.value 
+        sumDiv.innerHTML = ""
+        let num = 0
+        for (x = 1; x <= userInputValue; x++) {
+            num = num + x
+            sumDiv.innerHTML = num
+        }
+
+    }
+    startBtn.addEventListener("click", renderSum)
+</script>    
+</html>

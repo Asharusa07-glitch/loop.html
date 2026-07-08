@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Number Pattern</h1>
+    <input placeholder="Enter number to see pattern" id="user_input"></input>
+    <button id="pattern_button">Click</button>
+    <div id="pattern_div"></div>
+</body>
+<script>
+    let userInput = document.getElementById("user_input")
+    let patternBtn = document.getElementById("pattern_button")
+    let patternDiv = document.getElementById("pattern_div")
+    let renderPattern = () => {
+        let userInputValue = userInput.value 
+        patternDiv.innerHTML = ""
+        let pattern = ""
+        for (let x = 1; x <= userInputValue; x++) {
+            pattern += x +","
+            patternDiv.innerHTML += "<p>" + pattern + "</p>"
+        }
+
+    }
+    patternBtn.addEventListener("click", renderPattern)
+</script>
+</html>
